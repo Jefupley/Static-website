@@ -1,7 +1,6 @@
-from textnode import TextNode, TextType
+from gencontent import generate_pages_recursive
 
 def main():
-    link =  TextNode("test_run", TextType.BOLD, "https://boot.dev")
-    print(link)
+    generate_pages_recursive("content", "template.html", "public")
 
 main()
